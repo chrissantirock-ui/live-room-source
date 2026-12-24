@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Live Room - 8-track tape studio</title>
+    <meta
+      name="description"
+      content="An 8-track tape studio for recording whole performances in one room, with bleed, a room mic, a live mixdown and an LP master."
+    />
+    <meta name="theme-color" content="#191817" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="apple-mobile-web-app-title" content="Live Room" />
+    <meta property="og:title" content="Live Room - 8-track tape studio" />
+    <meta
+      property="og:description"
+      content="Record whole performances in one room, the way records were cut in the 1960s and 70s."
+    />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="img/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+    <link
+      rel="preload"
+      href="fonts/barlow-semi-condensed-700.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-view="console">
+    <a class="skip" href="#main">Skip to the studio</a>
+    <header class="top">
+      <h1>Live Room</h1>
+      <button
+        type="button"
+        id="session"
+        class="tapebox"
+        data-testid="button-sessions"
+        aria-label="Open the tape shelf"
+      >
+        <span id="session-name">No reel loaded</span>
+      </button>
+      <nav aria-label="Views" id="tabs"></nav>
+      <button type="button" id="help" class="textkey" data-testid="button-help">Help</button>
+    </header>
+    <main id="main">
+      <div class="view studio">
+        <section id="deck" aria-label="Tape machine"></section>
+        <section id="room" aria-label="The room"></section>
+        <section id="fx" aria-label="Effects rack"></section>
+      </div>
+      <section id="console" aria-label="Mixing console"></section>
+      <section id="sheet" aria-label="Track sheet"></section>
+      <section id="master" aria-label="Mastering"></section>
+    </main>
+    <footer class="transport" id="transport" aria-label="Transport"></footer>
+    <dialog id="dlg" aria-labelledby="dlg-title"></dialog>
+    <noscript>Live Room needs JavaScript to run the tape machine.</noscript>
+    <script src="js/engine.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/band.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/controls.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

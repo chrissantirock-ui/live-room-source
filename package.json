@@ -1,0 +1,18 @@
+{
+  "name": "live-room",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An 8-track tape studio that runs in the browser",
+  "license": "MIT",
+  "scripts": {
+    "start": "http-server . -p 8123 -c-1",
+    "format": "prettier --write js css tests sw.js index.html",
+    "test": "node tests/audio.js",
+    "test:browser": "node tests/browser.js && node tests/layout.js"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "playwright": "^1.65.1",
+    "prettier": "^3.0.0"
+  }
+}
