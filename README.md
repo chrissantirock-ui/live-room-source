@@ -8,7 +8,7 @@ An 8-track tape studio in the browser, built around how records were made in the
 - **Tape.** Saturation, wow and flutter, hiss, varispeed of ±10%, and highs that soften with every bounce.
 - **Console.** Three-band EQ, tube-style compression and a VU meter on each track, with plate reverb, spring reverb, tape echo and slapback.
 - **Live mixdown.** The app records your fader moves as the tape plays. There is no automation.
-- **LP master.** A cutting chain with optional crackle, exported as a 24-bit, 48 kHz WAV.
+- **LP master.** A cutting chain with optional crackle. The Export button in Mastering cuts the master as a 24-bit, 48 kHz WAV (or CD-quality 44.1 kHz, 16-bit), an MP3 preview for sharing, and stems — every track as its own WAV, all the same length and start-aligned, so a session drops into Pro Tools, Logic or any other DAW track by track.
 - **No waveform editing, copy-paste or undo.** You commit to takes.
 
 It is an installable web app. Recordings stay on your device, and it needs no account or server.
@@ -43,4 +43,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how the code is organised and how to 
 
 ## License
 
-The code is under the [MIT License](LICENSE). The fonts (Barlow Semi Condensed, Courier Prime and Covered By Your Grace) are under the SIL Open Font License; see [fonts/licenses](fonts/licenses).
+The code is under the [MIT License](LICENSE). The MP3 preview uses lamejs (`js/vendor/lame.min.js`), which is under the LGPL-3.0. The fonts (Barlow Semi Condensed, Courier Prime and Covered By Your Grace) are under the SIL Open Font License; see [fonts/licenses](fonts/licenses).
